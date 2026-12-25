@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:44:20.640040+00:00",
+  "generated_at": "2026-12-25T18:05:21.177412+00:00",
   "cache_ttl_minutes": 60,
   "disclaimer": "Solo scopo informativo/didattico, non consulenza finanziaria.",
   "items": [
@@ -16,7 +16,7 @@
       "score": 2,
       "signal": "COMPRA",
       "reason": "Rsi 53.08; trend rialzista; consenso buy.",
-      "source": "live",
+      "source": "cache_fresh",
       "is_stale": false,
       "updated_at": "2026-12-25T17:44:18.690421+00:00"
     },
@@ -33,7 +33,7 @@
       "score": 2,
       "signal": "COMPRA",
       "reason": "Rsi 49.79; consenso strong buy; upside +36.15%.",
-      "source": "live",
+      "source": "cache_fresh",
       "is_stale": false,
       "updated_at": "2026-12-25T17:44:19.231865+00:00"
     },
@@ -50,7 +50,7 @@
       "score": 1,
       "signal": "MANTIENI",
       "reason": "Rsi 47.44; trend ribassista; consenso buy; upside +64.56%.",
-      "source": "live",
+      "source": "cache_fresh",
       "is_stale": false,
       "updated_at": "2026-12-25T17:44:19.710956+00:00"
     },
@@ -67,7 +67,7 @@
       "score": 1,
       "signal": "MANTIENI",
       "reason": "Rsi 43.43; trend ribassista; consenso buy; upside +25.38%.",
-      "source": "live",
+      "source": "cache_fresh",
       "is_stale": false,
       "updated_at": "2026-12-25T17:44:19.990338+00:00"
     },
@@ -84,7 +84,7 @@
       "score": 2,
       "signal": "COMPRA",
       "reason": "Rsi 60.27; trend rialzista; consenso buy.",
-      "source": "live",
+      "source": "cache_fresh",
       "is_stale": false,
       "updated_at": "2026-12-25T17:44:20.327968+00:00"
     }
