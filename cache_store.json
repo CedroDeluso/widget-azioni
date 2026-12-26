@@ -14,7 +14,7 @@
     "reason": "Rsi 53.08; trend rialzista; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-26T04:41:41.471749+00:00"
+    "updated_at": "2026-12-26T06:46:29.798656+00:00"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -25,13 +25,13 @@
     "target_mean_price": 635.32,
     "upside_pct": 36.15,
     "trailing_pe": 24.35,
-    "forward_pe": 19.26,
+    "forward_pe": 19.28,
     "score": 2,
     "signal": "COMPRA",
     "reason": "Rsi 49.79; consenso strong buy; upside +36.15%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-26T04:41:42.397659+00:00"
+    "updated_at": "2026-12-26T06:46:30.754189+00:00"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -48,7 +48,7 @@
     "reason": "Rsi 47.44; trend ribassista; consenso buy; upside +64.56%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-26T04:41:42.959926+00:00"
+    "updated_at": "2026-12-26T06:46:31.172887+00:00"
   },
   "MC.PA": {
     "ticker": "MC.PA",
@@ -58,14 +58,14 @@
     "analyst_rating": "buy",
     "target_mean_price": 467.91,
     "upside_pct": 25.38,
-    "trailing_pe": 16.98,
-    "forward_pe": 16.01,
+    "trailing_pe": 17.01,
+    "forward_pe": 16.03,
     "score": 1,
     "signal": "MANTIENI",
     "reason": "Rsi 43.43; trend ribassista; consenso buy; upside +25.38%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-26T04:41:43.484238+00:00"
+    "updated_at": "2026-12-26T06:46:31.573504+00:00"
   },
   "RACE.MI": {
     "ticker": "RACE.MI",
@@ -75,13 +75,13 @@
     "analyst_rating": "buy",
     "target_mean_price": 401.02,
     "upside_pct": 4.07,
-    "trailing_pe": 40.56,
-    "forward_pe": 34.7,
+    "trailing_pe": 40.44,
+    "forward_pe": 34.89,
     "score": 2,
     "signal": "COMPRA",
     "reason": "Rsi 60.27; trend rialzista; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-26T04:41:44.027197+00:00"
+    "updated_at": "2026-12-26T06:46:31.999242+00:00"
   }
 }
