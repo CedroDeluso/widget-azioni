@@ -14,7 +14,7 @@
     "reason": "Rsi 53.08; trend rialzista; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-28T07:15:00.858548+00:00"
+    "updated_at": "2026-12-28T08:57:11.363171+00:00"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -31,7 +31,7 @@
     "reason": "Rsi 49.79; consenso strong buy; upside +36.15%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-28T07:15:01.706659+00:00"
+    "updated_at": "2026-12-28T08:57:12.251767+00:00"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -48,40 +48,40 @@
     "reason": "Rsi 47.44; trend ribassista; consenso buy; upside +64.56%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-28T07:15:02.194750+00:00"
+    "updated_at": "2026-12-28T08:57:12.651388+00:00"
   },
   "MC.PA": {
     "ticker": "MC.PA",
-    "price": 373.2,
-    "change_pct": 0.24,
-    "rsi_14": 43.43,
+    "price": 374.9,
+    "change_pct": 0.46,
+    "rsi_14": 44.97,
     "analyst_rating": "buy",
     "target_mean_price": 467.91,
-    "upside_pct": 25.38,
-    "trailing_pe": 17.01,
-    "forward_pe": 16.03,
+    "upside_pct": 24.81,
+    "trailing_pe": 17.09,
+    "forward_pe": 16.1,
     "score": 1,
     "signal": "MANTIENI",
-    "reason": "Rsi 43.43; trend ribassista; consenso buy; upside +25.38%.",
+    "reason": "Rsi 44.97; trend ribassista; consenso buy; upside +24.81%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-28T07:15:02.612273+00:00"
+    "updated_at": "2026-12-28T08:57:13.046682+00:00"
   },
   "RACE.MI": {
     "ticker": "RACE.MI",
-    "price": 385.35,
-    "change_pct": 0.38,
-    "rsi_14": 60.27,
+    "price": 386.1,
+    "change_pct": 0.19,
+    "rsi_14": 60.72,
     "analyst_rating": "buy",
     "target_mean_price": 401.02,
-    "upside_pct": 4.07,
-    "trailing_pe": 40.44,
-    "forward_pe": 34.89,
+    "upside_pct": 3.86,
+    "trailing_pe": 40.51,
+    "forward_pe": 34.96,
     "score": 2,
     "signal": "COMPRA",
-    "reason": "Rsi 60.27; trend rialzista; consenso buy.",
+    "reason": "Rsi 60.72; trend rialzista; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-28T07:15:03.067722+00:00"
+    "updated_at": "2026-12-28T08:57:13.560114+00:00"
   }
 }
