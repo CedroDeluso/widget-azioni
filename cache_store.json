@@ -14,7 +14,7 @@
     "reason": "Rsi 51.01; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-29T10:46:36.593881+00:00"
+    "updated_at": "2026-12-29T12:50:14.433664+00:00"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -25,13 +25,13 @@
     "target_mean_price": 635.32,
     "upside_pct": 37.0,
     "trailing_pe": 24.2,
-    "forward_pe": 19.14,
+    "forward_pe": 19.1,
     "score": 2,
     "signal": "COMPRA",
     "reason": "Rsi 48.45; consenso strong buy; upside +37.0%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-29T10:46:37.531154+00:00"
+    "updated_at": "2026-12-29T12:50:14.881657+00:00"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -48,7 +48,7 @@
     "reason": "Rsi 47.46; trend ribassista; consenso buy; upside +64.53%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-29T10:46:38.047391+00:00"
+    "updated_at": "2026-12-29T12:50:15.107484+00:00"
   },
   "MC.PA": {
     "ticker": "MC.PA",
@@ -58,30 +58,30 @@
     "analyst_rating": "buy",
     "target_mean_price": 467.91,
     "upside_pct": 24.88,
-    "trailing_pe": 17.05,
-    "forward_pe": 16.07,
+    "trailing_pe": 17.08,
+    "forward_pe": 16.09,
     "score": 1,
     "signal": "MANTIENI",
     "reason": "Rsi 44.88; trend ribassista; consenso buy; upside +24.88%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-29T10:46:38.555815+00:00"
+    "updated_at": "2026-12-29T12:50:15.327825+00:00"
   },
   "RACE.MI": {
     "ticker": "RACE.MI",
-    "price": 385.25,
-    "change_pct": -0.68,
-    "rsi_14": 59.26,
+    "price": 385.75,
+    "change_pct": -0.55,
+    "rsi_14": 59.72,
     "analyst_rating": "buy",
     "target_mean_price": 401.02,
-    "upside_pct": 4.09,
-    "trailing_pe": 40.55,
-    "forward_pe": 34.69,
+    "upside_pct": 3.96,
+    "trailing_pe": 40.48,
+    "forward_pe": 34.93,
     "score": 2,
     "signal": "COMPRA",
-    "reason": "Rsi 59.26; trend rialzista; consenso buy.",
+    "reason": "Rsi 59.72; trend rialzista; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-29T10:46:39.096103+00:00"
+    "updated_at": "2026-12-29T12:50:15.584555+00:00"
   }
 }
