@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:11:20.736650+00:00",
+  "generated_at": "2026-12-29T08:52:00.526047+00:00",
   "cache_ttl_minutes": 60,
   "disclaimer": "Solo scopo informativo/didattico, non consulenza finanziaria.",
   "items": [
@@ -18,7 +18,7 @@
       "reason": "Rsi 51.01; consenso buy.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2026-12-29T07:11:19.277090+00:00"
+      "updated_at": "2026-12-29T08:51:59.172664+00:00"
     },
     {
       "ticker": "MSFT",
@@ -35,7 +35,7 @@
       "reason": "Rsi 48.45; consenso strong buy; upside +37.0%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2026-12-29T07:11:19.832287+00:00"
+      "updated_at": "2026-12-29T08:51:59.590943+00:00"
     },
     {
       "ticker": "NVDA",
@@ -52,41 +52,41 @@
       "reason": "Rsi 47.46; trend ribassista; consenso buy; upside +64.53%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2026-12-29T07:11:20.062238+00:00"
+      "updated_at": "2026-12-29T08:51:59.827229+00:00"
     },
     {
       "ticker": "MC.PA",
-      "price": 373.2,
-      "change_pct": 0.24,
-      "rsi_14": 43.43,
+      "price": 376.55,
+      "change_pct": 0.28,
+      "rsi_14": 46.46,
       "analyst_rating": "buy",
       "target_mean_price": 467.91,
-      "upside_pct": 25.38,
-      "trailing_pe": 17.11,
-      "forward_pe": 16.12,
+      "upside_pct": 24.26,
+      "trailing_pe": 17.16,
+      "forward_pe": 16.17,
       "score": 1,
       "signal": "MANTIENI",
-      "reason": "Rsi 43.43; trend ribassista; consenso buy; upside +25.38%.",
+      "reason": "Rsi 46.46; trend ribassista; consenso buy; upside +24.26%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2026-12-29T07:11:20.274725+00:00"
+      "updated_at": "2026-12-29T08:52:00.048787+00:00"
     },
     {
       "ticker": "RACE.MI",
-      "price": 385.35,
-      "change_pct": 0.38,
-      "rsi_14": 60.27,
+      "price": 386.1,
+      "change_pct": -0.46,
+      "rsi_14": 60.04,
       "analyst_rating": "buy",
       "target_mean_price": 401.02,
-      "upside_pct": 4.07,
-      "trailing_pe": 40.7,
-      "forward_pe": 35.12,
+      "upside_pct": 3.86,
+      "trailing_pe": 40.51,
+      "forward_pe": 34.96,
       "score": 2,
       "signal": "COMPRA",
-      "reason": "Rsi 60.27; trend rialzista; consenso buy.",
+      "reason": "Rsi 60.04; trend rialzista; consenso buy.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2026-12-29T07:11:20.524101+00:00"
+      "updated_at": "2026-12-29T08:52:00.295146+00:00"
     }
   ]
 }
