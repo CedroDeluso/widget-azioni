@@ -14,7 +14,7 @@
     "reason": "Rsi 50.61; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-30T02:46:40.915949+00:00"
+    "updated_at": "2026-12-30T04:51:49.120122+00:00"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -25,13 +25,13 @@
     "target_mean_price": 635.32,
     "upside_pct": 37.56,
     "trailing_pe": 24.1,
-    "forward_pe": 19.06,
+    "forward_pe": 19.02,
     "score": 2,
     "signal": "COMPRA",
     "reason": "Rsi 47.56; consenso strong buy; upside +37.56%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-30T02:46:41.873418+00:00"
+    "updated_at": "2026-12-30T04:51:49.701663+00:00"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -48,7 +48,7 @@
     "reason": "Rsi 46.24; trend ribassista; consenso buy; upside +66.58%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-30T02:46:42.419530+00:00"
+    "updated_at": "2026-12-30T04:51:50.013848+00:00"
   },
   "MC.PA": {
     "ticker": "MC.PA",
@@ -58,14 +58,14 @@
     "analyst_rating": "buy",
     "target_mean_price": 467.91,
     "upside_pct": 24.61,
-    "trailing_pe": 16.94,
-    "forward_pe": 15.97,
+    "trailing_pe": 16.97,
+    "forward_pe": 15.99,
     "score": 1,
     "signal": "MANTIENI",
     "reason": "Rsi 45.49; trend ribassista; consenso buy; upside +24.61%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-30T02:46:42.961219+00:00"
+    "updated_at": "2026-12-30T04:51:50.322129+00:00"
   },
   "RACE.MI": {
     "ticker": "RACE.MI",
@@ -75,13 +75,13 @@
     "analyst_rating": "buy",
     "target_mean_price": 401.02,
     "upside_pct": 3.38,
-    "trailing_pe": 40.65,
-    "forward_pe": 34.78,
+    "trailing_pe": 40.52,
+    "forward_pe": 34.97,
     "score": 2,
     "signal": "COMPRA",
     "reason": "Rsi 61.77; trend rialzista; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-30T02:46:43.599246+00:00"
+    "updated_at": "2026-12-30T04:51:50.651624+00:00"
   }
 }
