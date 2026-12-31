@@ -7,14 +7,14 @@
     "analyst_rating": "buy",
     "target_mean_price": 350.33,
     "upside_pct": 3.04,
-    "trailing_pe": 38.24,
+    "trailing_pe": 37.86,
     "forward_pe": 32.16,
     "score": 1,
     "signal": "MANTIENI",
     "reason": "Rsi 46.84; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-31T04:51:54.822422+00:00"
+    "updated_at": "2026-12-31T06:58:53.459269+00:00"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -25,13 +25,13 @@
     "target_mean_price": 635.32,
     "upside_pct": 37.46,
     "trailing_pe": 24.12,
-    "forward_pe": 19.04,
+    "forward_pe": 19.08,
     "score": 2,
     "signal": "COMPRA",
     "reason": "Rsi 47.74; consenso strong buy; upside +37.46%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-31T04:51:55.328219+00:00"
+    "updated_at": "2026-12-31T06:58:53.911638+00:00"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -48,7 +48,7 @@
     "reason": "Rsi 43.84; trend ribassista; consenso buy; upside +69.68%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-31T04:51:55.637064+00:00"
+    "updated_at": "2026-12-31T06:58:54.214522+00:00"
   },
   "MC.PA": {
     "ticker": "MC.PA",
@@ -58,14 +58,14 @@
     "analyst_rating": "buy",
     "target_mean_price": 467.91,
     "upside_pct": 25.68,
-    "trailing_pe": 16.9,
-    "forward_pe": 15.92,
+    "trailing_pe": 16.87,
+    "forward_pe": 15.9,
     "score": 1,
     "signal": "MANTIENI",
     "reason": "Rsi 43.13; trend ribassista; consenso buy; upside +25.68%.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-31T04:51:55.930602+00:00"
+    "updated_at": "2026-12-31T06:58:54.499913+00:00"
   },
   "RACE.MI": {
     "ticker": "RACE.MI",
@@ -75,13 +75,13 @@
     "analyst_rating": "buy",
     "target_mean_price": 401.02,
     "upside_pct": 3.84,
-    "trailing_pe": 40.79,
-    "forward_pe": 35.2,
+    "trailing_pe": 40.92,
+    "forward_pe": 35.01,
     "score": 2,
     "signal": "COMPRA",
     "reason": "Rsi 60.14; trend rialzista; consenso buy.",
     "source": "live",
     "is_stale": false,
-    "updated_at": "2026-12-31T04:51:56.260855+00:00"
+    "updated_at": "2026-12-31T06:58:54.809304+00:00"
   }
 }
