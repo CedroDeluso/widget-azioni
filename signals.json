@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:00:36.466296+00:00",
+  "generated_at": "2027-01-01T08:47:47.046137+00:00",
   "cache_ttl_minutes": 60,
   "disclaimer": "Solo scopo informativo/didattico, non consulenza finanziaria.",
   "items": [
@@ -18,7 +18,7 @@
       "reason": "Rsi 44.1; consenso buy.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-01T07:00:34.738447+00:00"
+      "updated_at": "2027-01-01T08:47:43.544061+00:00"
     },
     {
       "ticker": "MSFT",
@@ -35,7 +35,7 @@
       "reason": "Rsi 45.24; consenso strong buy; upside +38.93%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-01T07:00:35.298131+00:00"
+      "updated_at": "2027-01-01T08:47:44.733800+00:00"
     },
     {
       "ticker": "NVDA",
@@ -52,24 +52,24 @@
       "reason": "Rsi 42.58; trend ribassista; consenso buy; upside +71.97%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-01T07:00:35.587697+00:00"
+      "updated_at": "2027-01-01T08:47:45.291966+00:00"
     },
     {
       "ticker": "MC.PA",
-      "price": 370.75,
-      "change_pct": -0.42,
-      "rsi_14": 41.99,
+      "price": 367.45,
+      "change_pct": -0.89,
+      "rsi_14": 39.6,
       "analyst_rating": "buy",
       "target_mean_price": 467.91,
-      "upside_pct": 26.21,
+      "upside_pct": 27.34,
       "trailing_pe": 16.72,
       "forward_pe": 15.76,
       "score": 1,
       "signal": "MANTIENI",
-      "reason": "Rsi 41.99; trend ribassista; consenso buy; upside +26.21%.",
+      "reason": "Rsi 39.6; trend ribassista; consenso buy; upside +27.34%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-01T07:00:35.866464+00:00"
+      "updated_at": "2027-01-01T08:47:45.948282+00:00"
     },
     {
       "ticker": "RACE.MI",
@@ -86,7 +86,7 @@
       "reason": "Rsi 61.77; trend rialzista; consenso buy.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-01T07:00:36.185939+00:00"
+      "updated_at": "2027-01-01T08:47:46.508444+00:00"
     }
   ]
 }
