@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:46:37.825242+00:00",
+  "generated_at": "2027-01-02T08:39:17.753686+00:00",
   "cache_ttl_minutes": 60,
   "disclaimer": "Solo scopo informativo/didattico, non consulenza finanziaria.",
   "items": [
@@ -18,7 +18,7 @@
       "reason": "Rsi 44.1; consenso buy.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-02T06:46:34.679842+00:00"
+      "updated_at": "2027-01-02T08:39:14.723728+00:00"
     },
     {
       "ticker": "MSFT",
@@ -35,7 +35,7 @@
       "reason": "Rsi 45.24; consenso strong buy; upside +38.93%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-02T06:46:35.901693+00:00"
+      "updated_at": "2027-01-02T08:39:15.680713+00:00"
     },
     {
       "ticker": "NVDA",
@@ -52,7 +52,7 @@
       "reason": "Rsi 42.58; trend ribassista; consenso buy; upside +71.97%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-02T06:46:36.360832+00:00"
+      "updated_at": "2027-01-02T08:39:16.189690+00:00"
     },
     {
       "ticker": "MC.PA",
@@ -69,7 +69,7 @@
       "reason": "Rsi 39.6; trend ribassista; consenso buy; upside +27.34%.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-02T06:46:36.862505+00:00"
+      "updated_at": "2027-01-02T08:39:16.691284+00:00"
     },
     {
       "ticker": "RACE.MI",
@@ -86,7 +86,7 @@
       "reason": "Rsi 61.77; trend rialzista; consenso buy.",
       "source": "live",
       "is_stale": false,
-      "updated_at": "2027-01-02T06:46:37.353551+00:00"
+      "updated_at": "2027-01-02T08:39:17.257924+00:00"
     }
   ]
 }
